@@ -7,7 +7,7 @@ Many people asking me this question that who can learn Salesforce CRM admin trai
 
 Some of my friends from degree background, Sceince, political, MBA, commerce etc,. students are also cracking jobs on this technology.
 
-Salesforce Online Training Hyderabad.
+[Salesforce Online Training](http://www.capitalinfosol.com).
 
 CRM CONCEPTS 
 
